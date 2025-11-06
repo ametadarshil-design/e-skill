@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skill-E | Profile</title>
+  <link rel="stylesheet" href="profile.css" />
+  <link rel="stylesheet" href="theme.css">
+
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+  <div class="logo">Skill-E</div>
+  <ul class="nav-links">
+    <li><a href="dashboard.html">Courses</a></li>
+    <li><a href="books.html">Books</a></li>
+    <li><a href="profile.html">Profile</a></li>
+    <li><a href="#" id="logoutBtn">Logout</a></li>
+
+  </ul>
+  <div class="toggle-container">
+    <span id="themeIcon">🌙</span>
+  </div>
+</nav>
+
+
+  <!-- Profile Section -->
+  <section class="profile-section">
+    <div class="profile-card">
+      <!-- <img src="walter.jpeg" alt="Profile Avatar" class="avatar"> -->
+
+      <h2 id="userName">Learner</h2>
+      <p id="userEmail"></p>
+    </div>
+
+    <div class="stats-section">
+      <h2>Your Learning Progress</h2>
+      <div class="stats-grid" id="progressGrid">
+        <!-- Course progress cards injected here -->
+      </div>
+      <div class="overall">
+        <p id="overallProgress"></p>
+        <button id="resetBtn">Reset Progress</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="profile.js"></script>
+  <script src="theme.js"></script>
+
+  <!-- Add after your existing scripts -->
+<script>
+  // 🟢 Update Username and Email Dynamically
+  const storedEmail = localStorage.getItem("userEmail") || "guest@example.com";
+  const storedName = storedEmail.split("@")[0];
+  const nameEl = document.querySelector("#username") || document.querySelector("h2");
+  const emailEl = document.querySelector("#email") || document.querySelector("p");
+  if (nameEl) nameEl.textContent = storedName;
+  if (emailEl) emailEl.textContent = storedEmail;
+</script>
+
+</body>
+</html>

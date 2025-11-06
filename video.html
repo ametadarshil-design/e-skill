@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skill-E | Course Player</title>
+  <link rel="stylesheet" href="css/video.css" />
+  <link rel="stylesheet" href="css/theme.css">
+
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+  <div class="logo">Skill-E</div>
+  <ul class="nav-links">
+    <li><a href="dashboard.html">Courses</a></li>
+    <li><a href="books.html">Books</a></li>
+    <li><a href="profile.html">Profile</a></li>
+  </ul>
+  <div class="toggle-container">
+    <span id="themeIcon">🌙</span>
+  </div>
+</nav>
+
+
+  <!-- Main Layout -->
+  <div class="player-container">
+    <!-- Sidebar -->
+    <div class="sidebar" id="moduleList"></div>
+
+    <!-- Video Player Area -->
+    <div class="video-area">
+      <iframe id="videoFrame" src="" allowfullscreen></iframe>
+
+      <div class="controls">
+        <button id="prevBtn">⬅ Previous</button>
+        <button id="nextBtn">Next ➡</button>
+      </div>
+
+      <div class="progress-info">
+        <p>Progress: <span id="progressPercent">0%</span></p>
+        <div class="progress-bar">
+          <div id="progressFill"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/video.js"></script>
+  <script src="js/theme.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses | Skill-E</title>
+  <link rel="stylesheet" href="courses.css">
+</head>
+<body>
+  <header class="navbar">
+    <h2>Skill-E</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="courses.html" class="active">Courses</a>
+      <a href="books.html">Books</a>
+      <a href="analytics.html">Analytics</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+  </header>
+
+  <section class="courses-section">
+    <h1>Courses</h1>
+    <div class="course-grid">
+      <div class="course-card" data-course="webdev">
+        <img src="assets/images/sigma6.jpg" alt="Web Dev">
+        <h2>Full-Stack Web Development</h2>
+        <p>Master HTML, CSS, JS, React, and backend in one path.</p>
+        <button class="open-course">Start Learning</button>
+      </div>
+
+      <div class="course-card" data-course="uiux">
+        <img src="assets/images/uiux.jpg" alt="UI UX">
+        <h2>UI / UX Design</h2>
+        <p>Learn to design user-friendly, visually stunning interfaces.</p>
+        <button class="open-course">Start Learning</button>
+      </div>
+
+      <div class="course-card" data-course="dsa">
+        <img src="assets/images/dsa.jpg" alt="DSA">
+        <h2>Data Structures & Algorithms</h2>
+        <p>Sharpen your problem-solving skills with structured DSA lessons.</p>
+        <button class="open-course">Start Learning</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dark mode learning modal -->
+  <div id="courseModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2 id="courseTitle"></h2>
+      <div class="video-grid" id="videoGrid"></div>
+      <div class="progress-section">
+        <h3>Overall Progress</h3>
+        <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+        <p id="progressText">0%</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="courses.js"></script>
+</body>
+</html>

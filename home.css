@@ -1,0 +1,263 @@
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+  background: var(--bg-color);
+  color: var(--text-color);
+}
+.hero-content {
+  max-width: 500px;
+}
+.hero-content h1 {
+  font-size: 2.8rem;
+  color: var(--accent-color);
+  margin-bottom: 15px;
+}
+.hero-content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+.hero-content button {
+  background: var(--accent-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.hero-content button:hover {
+  background: #355ca8;
+}
+.hero-img {
+  width: 400px;
+  max-width: 45%;
+  border-radius: 20px;
+}
+
+/* Features */
+.features {
+  text-align: center;
+  padding: 60px 40px;
+  background: var(--card-bg);
+}
+.features h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: var(--text-color);
+}
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+.feature-card {
+  background: var(--bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  padding: 25px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.feature-card img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+.feature-card h3 {
+  color: var(--accent-color);
+  margin-bottom: 10px;
+}
+
+/* Motivation Section */
+.motivation {
+  padding: 60px 20px;
+  background: linear-gradient(90deg, #4b6cb7, #182848);
+  color: white;
+  text-align: center;
+}
+.motivation h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+  background: var(--card-bg);
+  color: var(--text-color);
+  text-align: center;
+  padding: 20px 0;
+  border-top: 1px solid var(--border-color);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+  .hero-img {
+    width: 80%;
+    margin-top: 20px;
+  }
+}
+/* Featured Video Courses Section */
+section.video-section {
+  background: var(--card-bg);
+  padding: 80px 40px;
+  border-radius: 40px;
+  text-align: center;
+}
+
+section.video-section h2 {
+  font-size: 2rem;
+  color: var(--text-color);
+  margin-bottom: 50px;
+}
+
+/* Arrange course categories into cards */
+section.video-section > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Each course block as a card */
+section.video-section h3 {
+  background: var(--bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  padding: 25px 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+  color: var(--accent-color);
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+}
+
+/* Links list inside card */
+section.video-section ul {
+  list-style: none;
+  margin: 0;
+  padding: 0 10px 15px 10px;
+  background: var(--bg-color);
+  border: 1px solid var(--border-color);
+  border-top: none;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  text-align: left;
+}
+
+section.video-section ul li {
+  padding: 8px 0;
+}
+
+section.video-section a {
+  text-decoration: none;
+  color: var(--text-color);
+  transition: 0.2s ease;
+}
+
+section.video-section a:hover {
+  color: var(--accent-color);
+  text-decoration: underline;
+}
+
+/* Hover lift effect on entire block */
+section.video-section h3:hover,
+section.video-section ul:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  section.video-section {
+    padding: 60px 20px;
+  }
+}
+/* --- Hero Image Enhancements --- */
+
+/* Control image size and alignment */
+.hero-img {
+  width: 420px;          /* Balanced width */
+  height: auto;          /* Maintains aspect ratio */
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: all 0.4s ease-in-out;
+  object-fit: cover;
+}
+
+/* Hover animation for a modern, premium effect */
+.hero-img:hover {
+  transform: scale(1.05) rotate(1deg);
+  box-shadow: 0 15px 35px rgba(75, 108, 183, 0.35);
+  filter: brightness(1.05);
+}
+
+/* Optional subtle glow effect */
+.hero-img:hover::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(88, 134, 255, 0.3);
+  pointer-events: none;
+}
+
+/* Responsive tweak */
+@media (max-width: 768px) {
+  .hero-img {
+    width: 100%;
+    max-width: 360px;
+    border-radius: 15px;
+  }
+}
+/* --- Hero Image Fix --- */
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end; /* moves image to the right */
+  align-items: center;
+  position: relative;
+}
+
+.hero-img {
+  width: 460px;             /* ensures the image is visible properly */
+  height: auto;
+  border-radius: 20px;
+  object-fit: cover;
+  transition: all 0.4s ease-in-out;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Hover effect */
+.hero-img:hover {
+  transform: scale(1.05) rotate(1deg);
+  box-shadow: 0 15px 35px rgba(75, 108, 183, 0.35);
+  filter: brightness(1.08);
+}
+
+/* Responsive adjustment */
+@media (max-width: 900px) {
+  .hero-image {
+    justify-content: center; /* centers image in mobile view */
+  }
+  .hero-img {
+    width: 90%;
+    max-width: 350px;
+    border-radius: 15px;
+  }
+}

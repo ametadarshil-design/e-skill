@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skill-E | Courses</title>
+  <link rel="stylesheet" href="dashboard.css" />
+  <link rel="stylesheet" href="theme.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Skill-E</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="dashboard.html" class="active">Courses</a></li>
+      <li><a href="books.html">Books</a></li>
+      <li><a href="analytics.html">Analytics</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="#" id="logoutBtn">Logout</a></li>
+
+    </ul>
+    <div class="toggle-container"><span id="themeIcon">🌙</span></div>
+  </nav>
+
+  <!-- Dashboard -->
+  <section class="welcome-section">
+    <h1>Hi Darshil, Welcome to Your Courses!</h1>
+  </section>
+
+  <section class="courses-section">
+    <h2>Courses</h2>
+    <div class="courses-grid" id="courseContainer"></div>
+  </section>
+
+  <script src="dashboard.js"></script>
+  <script src="theme.js"></script>
+</body>
+</html>

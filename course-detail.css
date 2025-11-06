@@ -1,0 +1,359 @@
+body {
+  background-color: #f8fafc; /* soft white */
+  color: #1e293b; /* dark slate for text */
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background-color: #fff;
+  color: #1e293b;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.navbar a {
+  color: #1e293b;
+}
+
+.navbar a:hover {
+  color: #2563eb; /* subtle blue hover */
+}
+
+.video-section {
+  padding: 40px 60px;
+}
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+.video-card {
+  background-color: #fff;
+  color: #1e293b;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.course-card {
+  background-color: #ffffff;
+  color: #1e293b;
+  border-radius: 20px;                     /* 👈 smooth card edges */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;                        /* ensures image corners also round */
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);             /* hover lift */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Image styling inside the card */
+.course-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 20px 20px 0 0;            /* matches top rounded corners */
+}
+
+/* Card text/info area */
+.course-card .info {
+  padding: 15px;
+}
+
+/* Optional: spacing and alignment for the footer (like Watch button) */
+.course-card .info button {
+  align-self: flex-start;
+}
+
+
+.video-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.video-info {
+  padding: 15px;
+}
+.video-info h4 {
+  margin-bottom: 5px;
+}
+.video-info button {
+  margin-top: 10px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+/* ✅ Modern Blue Gradient Progress Bar */
+.tracker {
+  text-align: center;
+  margin: 40px auto;
+  padding: 20px;
+  max-width: 600px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.tracker h3 {
+  color: #1e293b;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 14px;
+  background-color: #e5e7eb; /* light gray background */
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+/* Fill inside the bar */
+#progressFill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #2563eb, #1d4ed8); /* beautiful blue gradient */
+  border-radius: 8px;
+  transition: width 0.4s ease-in-out;
+}
+
+/* Percentage text */
+#progressText {
+  font-weight: 600;
+  color: #2563eb;
+  margin-top: 6px;
+  font-size: 15px;
+}
+
+button, 
+.watch-btn {
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  color: #fff;
+  border: none;
+  outline: none;
+  border-radius: 12px;              /* 👈 smooth round corners */
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+/* Hover effect */
+button:hover, 
+.watch-btn:hover {
+  background: linear-gradient(90deg, #1e40af, #1d4ed8);
+  box-shadow: 0 6px 15px rgba(37, 99, 235, 0.4);
+  transform: translateY(-2px);
+}
+
+/* Click (active) effect */
+button:active, 
+.watch-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 8px rgba(37, 99, 235, 0.2);
+}
+.course-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  justify-content: center;
+}
+/* === VIDEO GRID LAYOUT === */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  padding: 20px;
+  justify-content: center;
+}
+
+/* === INDIVIDUAL VIDEO CARDS === */
+.video-card {
+  background-color: #ffffff;
+  color: #1e293b;
+  border-radius: 20px; /* ✅ rounded edges */
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  overflow: hidden; /* keeps image corners round */
+  transition: all 0.3s ease; /* enables hover animation */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Hover effect */
+.video-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* === CARD IMAGE === */
+.video-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 20px 20px 0 0;
+  transition: transform 0.3s ease;
+}
+
+.video-card:hover img {
+  transform: scale(1.04);
+}
+
+/* === TEXT AREA === */
+.video-card h3 {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 15px;
+}
+
+.video-card p {
+  margin: 0 15px 10px;
+  color: #64748b;
+}
+
+/* === BUTTON === */
+.video-card button {
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  color: white;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  padding: 10px 20px;
+  margin: 15px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.video-card button:hover {
+  background: linear-gradient(90deg, #1e40af, #1d4ed8);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.35);
+}
+/* === CARD TEXT AREA === */
+.video-card .info {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  padding: 15px;
+}
+
+/* Title and status */
+.video-card h3 {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+}
+
+.video-card p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+/* Button container aligned right */
+.video-card .button-container {
+  display: flex;
+  justify-content: flex-end; /* ✅ shifts button to the right */
+}
+
+/* Button itself */
+.video-card button {
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  color: #fff;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  padding: 10px 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+.video-card button:hover {
+  background: linear-gradient(90deg, #1e40af, #1d4ed8);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.4);
+}
+/* ✅ Button right alignment */
+.video-card .info {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.video-card .button-container {
+  display: flex;
+  justify-content: flex-end; /* moves button to right side */
+}
+
+.video-card button {
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  color: #fff;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  padding: 10px 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+.video-card button:hover {
+  background: linear-gradient(90deg, #1e40af, #1d4ed8);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.35);
+}
+/* Button alignment */
+.video-card .info {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.video-card .button-container {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Button styling */
+.video-card button {
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  color: #fff;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  padding: 10px 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+.video-card button:hover {
+  background: linear-gradient(90deg, #1e40af, #1d4ed8);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.35);
+}

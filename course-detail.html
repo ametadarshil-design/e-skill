@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skill-E | Course Details</title>
+  <link rel="stylesheet" href="course-detail.css" />
+</head>
+<body>
+  <nav class="navbar dark">
+    <div class="logo">Skill-E</div>
+    <button onclick="window.location.href='dashboard.html'" class="back-btn">← Back to Courses</button>
+  </nav>
+
+  <section class="video-section">
+    <h2>Your Learning Videos</h2>
+    <div class="video-grid" id="videoGrid"></div>
+  </section>
+
+  <div class="tracker">
+    <h3>Overall Progress</h3>
+    <div class="progress-bar">
+      <div id="progressFill"></div>
+    </div>
+    <p id="progressText">0%</p>
+  </div>
+
+  <script src="course-detail.js"></script>
+</body>
+</html>

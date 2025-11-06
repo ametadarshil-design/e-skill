@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skill-E | Learn. Track. Grow.</title>
+  <link rel="stylesheet" href="theme.css" />
+<link rel="stylesheet" href="home.css" />
+
+
+</head>
+<body>
+<script>
+  // If user is not logged in, send them to login.html
+  if (!localStorage.getItem("userEmail")) {
+    window.location.href = "login.html";
+  }
+</script>
+
+    
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Skill-E</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="dashboard.html">Courses</a></li>
+      <li><a href="#" id="logoutBtn">Logout</a></li>
+
+
+              <!-- Course Cards Container -->
+<div id="courseContainer" class="course-container"></div>
+
+
+</div>
+      <li><a href="books.html">Books</a></li>
+      <li><a href="analytics.html">Analytics</a></li>
+      <li><a href="profile.html">Profile</a></li>
+    </ul>
+    <div class="toggle-container"><span id="themeIcon">🌙</span></div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Learn. Track. Grow. 🚀</h1>
+      <p>Welcome to <strong>Skill-E</strong> — your personal digital library for courses, books, and progress tracking.</p>
+      <button onclick="window.location.href='dashboard.html'">Start Learning</button>
+
+<!-- <img 
+  src="img.jpg" 
+  onerror="this.src='https://images.unsplash.com/photo-1606761568499-6b7dcb932b2e?auto=format&fit=crop&w=800&q=80';" 
+  class="hero-img" 
+  alt="Student learning"> -->
+
+</div>
+
+  </section>
+
+<!-- ================= Video Courses Section ================= -->
+<section class="video-section">
+  <h2>Featured Video Courses</h2>
+  <div class="video-grid">
+    <!-- Web-Dev Card -->
+    <div class="video-card">
+      <h3>Full-Stack Web Development</h3>
+      <ul>
+        <li><a href="https://youtu.be/HcOc7P5BMi4" target="_blank">HTML Crash Course</a></li>
+        <li><a href="https://youtu.be/ESnrn1kAD4E" target="_blank">CSS Basics</a></li>
+        <li><a href="https://youtu.be/VlPiVmYuoqw" target="_blank">JavaScript Masterclass</a></li>
+        <li><a href="https://www.youtube.com/playlist?list=PLinedj3B30sDby4Al-i13hQJGQoRQDfPo" target="_blank">Node JS Series</a></li>
+        <li><a href="https://youtu.be/30LWjhZzg50" target="_blank">TypeScript Intro</a></li>
+        <li><a href="https://youtu.be/k7o9R6eaSes" target="_blank">Next JS Basics</a></li>
+        <li><a href="https://youtu.be/RGKi6LSPDLU" target="_blank">React JS Full Course</a></li>
+        <li><a href="https://youtu.be/0LhBvp8qpro" target="_blank">Angular JS Guide</a></li>
+      </ul>
+    </div>
+
+    <!-- UI/UX Card -->
+    <div class="video-card">
+      <h3>UI / UX Design</h3>
+      <ul>
+        <li><a href="https://www.youtube.com/playlist?list=PLpKyNBYcYNJec4bUTVZUqxBQF5ezd96RT" target="_blank">UI/UX Fundamentals</a></li>
+        <li><a href="https://www.youtube.com/playlist?list=PL9p5auxyrweNdaSZKq9k7cOcYDzZyR7fc" target="_blank">Framer Fundamentals</a></li>
+        <li><a href="https://youtu.be/HKk4oLIzhhM" target="_blank">Spline 3D Intro</a></li>
+        <li><a href="https://youtu.be/7dJBDU8HBeQ" target="_blank">Figma Essentials</a></li>
+      </ul>
+    </div>
+
+    <!-- DSA Card -->
+    <div class="video-card">
+      <h3>Data Structures & Algorithms</h3>
+      <ul>
+        <li><a href="https://youtu.be/8wmn7k1TTcI" target="_blank">Arrays</a></li>
+        <li><a href="https://youtu.be/GX4SbJV7bas" target="_blank">Queues</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Features Section -->
+  <section class="features">
+    <h2>Everything You Need to Learn Smart</h2>
+    <div class="feature-grid">
+      <div class="feature-card" onclick="window.location.href='dashboard.html'">
+      <img src="https://cdn-icons-png.flaticon.com/512/1828/1828859.png" alt="Courses">
+        <h3>Interactive Courses</h3>
+
+
+        <p>Watch videos, track your progress, and become industry-ready.</p>
+      </div>
+      <div class="feature-card" onclick="window.location.href='books.html'">
+        <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Books">
+        <h3>Digital Library</h3>
+        <p>Explore curated e-books and guides across multiple domains.</p>
+      </div>
+      <div class="feature-card" onclick="window.location.href='analytics.html'">
+     <img src="https://cdn-icons-png.flaticon.com/512/1828/1828961.png" alt="Analytics">
+        <h3>Smart Analytics</h3>
+        <p>Visualize your learning data, consistency, and performance trends.</p>
+      </div>
+      <div class="feature-card" onclick="window.location.href='profile.html'">
+        <img src="https://cdn-icons-png.flaticon.com/512/1828/1828911.png" alt="Profile">
+        <h3>Your Profile</h3>
+        <p>Track your identity as a learner — all progress, one place.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Motivation Section -->
+  <section class="motivation">
+    <h2>“Consistency beats talent every single time.”</h2>
+    <p>Skill-E helps you stay consistent, inspired, and evolving each day.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Skill-E Digital Library | Built by Darshil </p>
+  </footer>
+
+ <script src="theme.js"></script>
+<script src="home.js"></script>
+
+</body>
+</html>

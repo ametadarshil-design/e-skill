@@ -1,0 +1,100 @@
+:root {
+  --bg-color: #f5f7ff;
+  --text-color: #182848;
+  --card-bg: #ffffff;
+  --accent-color: #4b6cb7;
+  --border-color: #ddd;
+}
+
+body.dark {
+  --bg-color: #121212;
+  --text-color: #f5f5f5;
+  --card-bg: #1e1e1e;
+  --accent-color: #5c7af1;
+  --border-color: #333;
+}
+
+/* Apply globally */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.4s, color 0.4s;
+}
+
+.card,
+.book-card,
+.course-card,
+.profile-card,
+.stats-section {
+  background: var(--card-bg);
+  border-color: var(--border-color);
+  transition: background-color 0.4s, color 0.4s;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--navbar-bg);
+  padding: 15px 60px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--accent-color);
+}
+
+.toggle-container {
+  cursor: pointer;
+  font-size: 1.3rem;
+}
+/* === NAVBAR FIX === */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--card-bg, #ffffff);
+  padding: 15px 80px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;       /* increased gap */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav-links li a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  transition: 0.3s ease;
+}
+
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: var(--accent-color, #3b57e3);
+}

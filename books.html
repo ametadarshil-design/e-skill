@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skill-E | Book Library</title>
+  <link rel="stylesheet" href="books.css">
+  <link rel="stylesheet" href="theme.css">
+
+</head>
+<body>
+  <!-- Navbar -->
+ <nav class="navbar">
+  <div class="logo">Skill-E</div>
+  <ul class="nav-links">
+    <li><a href="dashboard.html">Courses</a></li>
+    <li><a href="books.html">Books</a></li>
+    <li><a href="profile.html">Profile</a></li>
+    <li><a href="#" id="logoutBtn">Logout</a></li>
+
+  </ul>
+  <div class="toggle-container">
+    <span id="themeIcon">🌙</span>
+  </div>
+</nav>
+
+
+  <!-- Header -->
+  <header class="header">
+    <h1>Explore Your Digital Library 📚</h1>
+    <p>Learn deeply through hand-picked e-books, guides & references.</p>
+    <input type="text" id="searchInput" placeholder="🔍 Search for a book...">
+  </header>
+
+  <!-- Category Tabs -->
+  <div class="tabs">
+    <button class="tab active" data-category="all">All</button>
+    <button class="tab" data-category="programming">Programming</button>
+    <button class="tab" data-category="uiux">UI/UX</button>
+    <button class="tab" data-category="aiml">AI / ML</button>
+    <button class="tab" data-category="softskills">Soft Skills</button>
+  </div>
+
+  <!-- Books Container -->
+  <section class="books-section" id="bookContainer"></section>
+
+  <script src="books.js"></script>
+  <script src="theme.js"></script>
+
+</body>
+</html>

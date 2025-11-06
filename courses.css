@@ -1,0 +1,166 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: #f8f9ff;
+  color: #222;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 15px 50px;
+  box-shadow: 0 2px 8px rgb(255, 255, 255);
+}
+
+.navbar h2 {
+  color: #4154f1;
+  font-weight: 700;
+}
+
+.navbar nav a {
+  text-decoration: none;
+  color: #333;
+  margin: 0 15px;
+  font-weight: 500;
+}
+
+.navbar nav a.active {
+  color: #4154f1;
+}
+
+/* Course Grid */
+.courses-section {
+  padding: 60px;
+  text-align: center;
+}
+
+.course-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.course-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgb(255, 252, 252);
+  width: 300px;
+  text-align: center;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.course-card:hover {
+  transform: translateY(-8px);
+}
+
+.course-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.course-card button {
+  background: #4154f1;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.course-card button:hover {
+  background: #2e3fd7;
+}
+
+/* Dark Learning Modal */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgb(255, 254, 254);
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 60px;
+  z-index: 10;
+}
+
+.modal-content {
+  background: #181818;
+  color: #fff;
+  border-radius: 15px;
+  padding: 30px;
+  width: 90%;
+  max-width: 1100px;
+  position: relative;
+}
+
+.close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #fff;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+  margin: 40px 0;
+}
+
+.video-card {
+  background: #fffefe;
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 10px;
+  text-align: left;
+}
+
+.video-card iframe {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.video-card h4 {
+  margin: 10px 0 5px;
+}
+
+.video-card button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.progress-section {
+  text-align: center;
+}
+
+.progress-bar {
+  width: 80%;
+  height: 8px;
+  background: #444;
+  border-radius: 6px;
+  margin: 10px auto;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 8px;
+  width: 0%;
+  background: #3b82f6;
+  border-radius: 6px;
+  transition: width 0.4s ease;
+}

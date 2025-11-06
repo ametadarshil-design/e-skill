@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f5f7ff;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: linear-gradient(90deg, #4b6cb7, #182848);
+  color: white;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.back-btn {
+  background: #ffd369;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* Player Layout */
+.player-container {
+  display: flex;
+  flex: 1;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 300px;
+  background: white;
+  border-right: 2px solid #e1e1e1;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  color: #182848;
+}
+
+.module {
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  background: #f1f4ff;
+  transition: 0.2s;
+}
+.module:hover {
+  background: #e1e8ff;
+}
+.module.active {
+  background: #d1d8ff;
+  font-weight: 600;
+}
+
+/* Video Area */
+.video-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+iframe {
+  width: 90%;
+  height: 480px;
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.controls {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.controls button {
+  padding: 10px 20px;
+  background: #4b6cb7;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+}
+.controls button:hover {
+  background: #355ca8;
+}
+
+/* Progress Bar */
+.progress-info {
+  margin-top: 20px;
+  text-align: center;
+}
+.progress-bar {
+  width: 90%;
+  height: 8px;
+  background: #ddd;
+  border-radius: 5px;
+  margin: 10px auto;
+  overflow: hidden;
+}
+#progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, #4b6cb7, #182848);
+  width: 0%;
+  transition: width 0.3s;
+}
+
+@media (max-width: 768px) {
+  .player-container {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    order: 2;
+  }
+  iframe {
+    width: 100%;
+    height: 280px;
+  }
+}

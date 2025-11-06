@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skill-E | Analytics</title>
+  <link rel="stylesheet" href="theme.css" />
+  <link rel="stylesheet" href="analytics.css" />
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Skill-E</div>
+    <ul class="nav-links">
+      <li><a href="dashboard.html">Courses</a></li>
+      <li><a href="books.html">Books</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="analytics.html" class="active">Analytics</a></li>
+      <li><a href="#" id="logoutBtn">Logout</a></li>
+
+    </ul>
+    <div class="toggle-container"><span id="themeIcon">🌙</span></div>
+  </nav>
+  <section class="analytics">
+  <h1>Your Learning Analytics 📊</h1>
+  <p>Visual overview of your progress across all skill areas.</p>
+
+  <div class="analytics-content">
+    <canvas id="progressChart"></canvas>
+  </div>
+
+  <div class="analytics-summary">
+    <h3>Summary</h3>
+    <ul id="summaryList"></ul>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="analytic.js"></script>
+
+
+  <!-- Analytics Section -->
+  <section class="analytics-section">
+    <h1>📊 Learning Analytics</h1>
+    <p>Track your progress, habits, and growth over time.</p>
+
+    <div class="analytics-grid">
+      <!-- Stats Overview -->
+      <div class="stat-card">
+        <h2 id="totalCourses">0</h2>
+        <p>Courses Started</p>
+      </div>
+      <div class="stat-card">
+        <h2 id="avgProgress">0%</h2>
+        <p>Average Progress</p>
+      </div>
+      <div class="stat-card">
+        <h2 id="totalVideos">0</h2>
+        <p>Videos Watched</p>
+      </div>
+      <div class="stat-card">
+        <h2 id="streak">🔥 0 Days</h2>
+        <p>Learning Streak</p>
+      </div>
+    </div>
+
+    <!-- Charts -->
+    <div class="charts-container">
+      <div class="chart-box">
+        <h3>Course-wise Progress</h3>
+        <canvas id="barChart"></canvas>
+      </div>
+      <div class="chart-box">
+        <h3>Time Spent by Category</h3>
+        <canvas id="pieChart"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <script src="theme.js"></script>
+  <script src="analytics.js"></script>
+  
+</body>
+</html>
